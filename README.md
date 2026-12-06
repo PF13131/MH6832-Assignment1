@@ -5,7 +5,7 @@ Code for Tasks 1-3 (portfolio choice in a binomial market). The market, wealth g
 
 ## Setup
 
-Python 3.10+.
+Python 3.9+.
 
 ```
 python3 -m venv .venv
@@ -43,5 +43,3 @@ All the random parts use fixed seeds, so rerunning should give exactly these num
 - Wealth grid 90, 90.5, ..., 109.5, so L = 90, H = 110, x0 = 100.
 - Menu: D = stocks 1-3, M = stocks 4-7, G = stocks 8-10, equal weights, with $50 or $100 put in (D50, M50, G50, D100, M100, G100). The $100 ones are only allowed when wealth >= 100.
 - alpha = 0.02, gamma = 0.95.
-
-`report/` has the LaTeX source and the PDF of the report.
